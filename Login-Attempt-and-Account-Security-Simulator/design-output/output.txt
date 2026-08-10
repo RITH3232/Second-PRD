@@ -1,0 +1,14 @@
+LOGIN SECURITY REPORT
+
+Attempt 1
+Username Status: Correct
+PIN Status: Incorrect
+Login Result: Failed
+Remaining Attempts: 2
+
+Attempt 2
+Username Status: Correct
+PIN Status: Correct
+Login Result: Successful
+
+Welcome, learner01.
