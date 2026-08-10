@@ -1,0 +1,11 @@
+ATTENDANCE REPORT
+
+Total Working Days: 9
+Present Days: 7
+Absent Days: 2
+Attendance Percentage: 77.8%
+
+Required Attendance: 75.0%
+Eligibility Status: ELIGIBLE
+Invalid Attendance Entries: 1
+Consistency Status: Good Attendance
