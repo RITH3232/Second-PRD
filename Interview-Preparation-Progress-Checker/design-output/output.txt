@@ -1,0 +1,38 @@
+INTERVIEW PREPARATION REPORT
+
+Student Name: Naveen
+Programming Status: Ready
+Aptitude Status: Ready
+Communication Status: Ready
+Resume Status: Completed
+Mock Interview Status: Completed
+Project Status: Completed
+
+Overall Preparation Percentage: 78.67%
+Final Result: INTERVIEW READY
+Recommended Action: Start applying and continue mock practice.
+
+----------------------------------------
+
+INTERVIEW PREPARATION REPORT
+
+Student Name: Divya
+Programming Status: Not Ready
+Aptitude Status: Not Ready
+Communication Status: Ready
+Resume Status: Completed
+Mock Interview Status: Not Completed
+Project Status: Not Completed
+
+Overall Preparation Percentage: 58.33%
+Final Result: NOT INTERVIEW READY
+
+Weak Areas:
+Programming
+Aptitude
+Mock Interview
+Project
+Recommended Action: Focus on weak areas before applying.
+
+----------------------------------------
+
