@@ -1,0 +1,32 @@
+COURSE SELECTION REPORT
+
+Student Name: Naveen
+Selected Interest: Software Development
+Career Goal: Backend Developer
+
+Readiness Status: Ready to Begin
+Recommended Learning Path: Programming Fundamentals and Java Development
+Suggested Daily Study Time: 3 Hours
+Foundation Revision Required: No
+
+Final Recommendation:
+Begin the learning path and practise consistently.
+
+----------------------------------------
+
+COURSE SELECTION REPORT
+
+Student Name: Priya
+Selected Interest: Data and Analytics
+Career Goal: Data Analyst
+
+Readiness Status: Needs Foundation Building
+Recommended Learning Path: Foundation Building in Data and Analytics
+Suggested Daily Study Time: 2 Hours
+Foundation Revision Required: Yes
+
+Final Recommendation:
+Revise the basics before starting the learning path.
+
+----------------------------------------
+
