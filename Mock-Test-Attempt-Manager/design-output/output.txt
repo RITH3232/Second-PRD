@@ -1,0 +1,25 @@
+MOCK TEST ATTEMPT REPORT
+
+Attempt 1
+Score: 48
+Correct Answers: 12
+Incorrect Answers: 8
+Result: Failed
+Remaining Attempts: 2
+
+Attempt 2
+Score: 57
+Correct Answers: 14
+Incorrect Answers: 6
+Result: Failed
+Remaining Attempts: 1
+
+Attempt 3
+Score: 68
+Correct Answers: 17
+Incorrect Answers: 3
+Result: Passed
+
+Best Score: 68
+Final Result: MOCK TEST CLEARED
+Message: Student passed on attempt 3.
