@@ -1,0 +1,18 @@
+Initial First Number: 12
+Initial Second Number: 5
+
+Selected Operation: Addition
+Result: 17
+
+Selected Operation: Increment First Number
+Updated First Number: 13
+
+Selected Operation: Compare Numbers
+Result: First number is greater.
+
+Selected Operation: Change Sign
+Updated First Number: -13
+
+Selected Operation: Exit
+Operator Explorer Closed.
+
