@@ -1,0 +1,14 @@
+STUDENT MARKS REPORT
+
+Student Name: Rahul
+Total Marks: 370
+Average Marks: 74.0
+Percentage: 74.0%
+
+Passed Subjects: 5
+Failed Subjects: 0
+
+Overall Result: PASS
+Grade: B
+Next-Level Eligibility: Eligible
+Message: Student can proceed to the next level.
