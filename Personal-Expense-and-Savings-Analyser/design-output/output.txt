@@ -1,0 +1,30 @@
+MONTHLY FINANCIAL REPORT
+
+Monthly Income: 70000.0
+Total Expenses: 50000.0
+Savings: 20000.0
+
+Expense Percentage: 71.43%
+Savings Percentage: 28.57%
+
+Expenses Exceed Income: No
+Financial Category: Good
+Message: Savings are healthy but can be improved.
+
+----------------------------------------
+
+MONTHLY FINANCIAL REPORT
+
+Monthly Income: 40000.0
+Total Expenses: 33000.0
+Savings: 7000.0
+
+Expense Percentage: 82.50%
+Savings Percentage: 17.50%
+
+Expenses Exceed Income: No
+Financial Category: Needs Improvement
+Message: Try to increase your savings percentage.
+
+----------------------------------------
+
