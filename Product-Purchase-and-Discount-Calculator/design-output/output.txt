@@ -1,0 +1,12 @@
+PURCHASE BILL
+
+Product: Headphones
+Original Amount: 5000.0
+Customer Discount: 500.0
+Membership Discount: 250.0
+Amount After Discount: 4250.0
+Tax Amount: 765.0
+Delivery Charge: 100.0
+
+Final Payable Amount: 5115.0
+Benefit Status: Membership benefit applied.
