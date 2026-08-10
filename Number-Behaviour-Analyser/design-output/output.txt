@@ -1,0 +1,23 @@
+Starting Number: 12
+
+Selected Operation: Positive, Negative or Zero
+Result: Positive Number
+
+Selected Operation: Even or Odd
+Result: Even Number
+
+Selected Operation: Divisibility
+Result: 12 is divisible by 3
+
+Selected Operation: Increment
+Updated Number: 13
+
+Selected Operation: Change Sign
+Updated Number: -13
+
+Selected Operation: Display Current Value
+Current Number: -13
+
+Selected Operation: Exit
+Number Analyser Closed.
+
